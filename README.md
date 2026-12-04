@@ -60,8 +60,8 @@ python infer.py --image RGB_PATH --depth DEPTH_PATH --output OUTPUT_PATH
 ```
 
 The depth prompt can be a `.npy` file in meters or a 16-bit PNG in millimeters (use `--depth_scale` for other units).
-It can have any resolution and is bicubically upsampled to the image size. The prompt must be dense, i.e., all
-values must be valid (finite and > 0). The output is saved as a `.npy` file in meters at the image resolution.
+The prompt can have any resolution, but it must be dense, i.e., all values must be valid (finite and > 0).
+AdaDS predicts the depth map at the resolution of the RGB image and saves it as a `.npy` file in meters.
 
 AdaDS can also be used in Python:
 
